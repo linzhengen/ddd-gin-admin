@@ -24,7 +24,7 @@ require (
 	github.com/tidwall/buntdb v1.4.0
 	github.com/urfave/cli/v3 v3.17.1
 	gopkg.in/yaml.v3 v3.0.1
-	gorm.io/driver/mysql v1.6.0
+	gorm.io/driver/mysql v1.6.1
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
